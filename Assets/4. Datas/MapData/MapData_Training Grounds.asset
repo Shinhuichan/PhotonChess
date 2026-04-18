@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 488591b2b0adc464294121e33bcd099c, type: 3}
+  m_Name: MapData_Training Grounds
+  m_EditorClassIdentifier: Assembly-CSharp::MapData
+  mapName: "\uBAA8\uC758 \uD6C8\uB828\uC7A5"
+  wallCells:
+  - {x: 1, y: 1}
+  - {x: 1, y: 18}
+  - {x: 3, y: 3}
+  - {x: 3, y: 11}
+  - {x: 4, y: 3}
+  - {x: 4, y: 4}
+  - {x: 4, y: 5}
+  - {x: 4, y: 6}
+  - {x: 4, y: 7}
+  - {x: 4, y: 8}
+  - {x: 4, y: 9}
+  - {x: 4, y: 10}
+  - {x: 4, y: 11}
+  - {x: 6, y: 7}
+  - {x: 7, y: 0}
+  - {x: 7, y: 1}
+  - {x: 7, y: 6}
+  - {x: 7, y: 7}
+  - {x: 7, y: 8}
+  - {x: 7, y: 13}
+  - {x: 7, y: 14}
+  - {x: 8, y: 7}
+  - {x: 10, y: 3}
+  - {x: 10, y: 4}
+  - {x: 10, y: 5}
+  - {x: 10, y: 6}
+  - {x: 10, y: 7}
+  - {x: 10, y: 8}
+  - {x: 10, y: 9}
+  - {x: 10, y: 10}
+  - {x: 10, y: 11}
+  - {x: 11, y: 3}
+  - {x: 11, y: 11}
+  - {x: 13, y: 1}
+  - {x: 13, y: 13}
+  - {x: 1, y: 13}
+  player1PlacementCells:
+  - {x: 0, y: 3}
+  - {x: 0, y: 11}
+  - {x: 1, y: 3}
+  - {x: 1, y: 6}
+  - {x: 1, y: 7}
+  - {x: 1, y: 8}
+  - {x: 1, y: 11}
+  - {x: 2, y: 3}
+  - {x: 2, y: 6}
+  - {x: 2, y: 8}
+  - {x: 2, y: 11}
+  - {x: 3, y: 0}
+  - {x: 3, y: 1}
+  - {x: 3, y: 2}
+  - {x: 3, y: 6}
+  - {x: 3, y: 7}
+  - {x: 3, y: 8}
+  - {x: 3, y: 12}
+  - {x: 3, y: 13}
+  - {x: 3, y: 14}
+  player2PlacementCells:
+  - {x: 11, y: 0}
+  - {x: 11, y: 1}
+  - {x: 11, y: 2}
+  - {x: 11, y: 6}
+  - {x: 11, y: 7}
+  - {x: 11, y: 8}
+  - {x: 11, y: 12}
+  - {x: 11, y: 13}
+  - {x: 11, y: 14}
+  - {x: 12, y: 3}
+  - {x: 12, y: 6}
+  - {x: 12, y: 8}
+  - {x: 12, y: 11}
+  - {x: 13, y: 3}
+  - {x: 13, y: 6}
+  - {x: 13, y: 7}
+  - {x: 13, y: 8}
+  - {x: 13, y: 11}
+  - {x: 14, y: 3}
+  - {x: 14, y: 11}
+  emperor1Pos: {x: 2, y: 7}
+  emperor2Pos: {x: 12, y: 7}
